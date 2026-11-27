@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: trade-review
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 2 --threads 4 --timeout 60 --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: SLIPPAGE_BPS
+        value: "5"
+      - key: MTF_MARGIN_DEFAULT
+        value: "0.25"

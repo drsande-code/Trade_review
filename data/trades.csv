@@ -37,5 +37,5 @@ CUPID-2026-12-15,CUPID,CNC,1000,,376.0534,2026-12-15,420,,Partial exit: intraday
 MCX-2026-12-15,MCX,MTF,70,2026-11-19,3599,2026-12-15,3978.7,,Partial exit (MTF): 8-EMA trail broken; 50% booked,
 MCX-2026-12-15,MCX,MTF,65,2026-12-03,4060,2026-12-15,3978.03,,Partial exit (MTF): 8-EMA trail broken; 50% booked,
 MCX-2026-12-15,MCX,MTF,60,2026-12-09,4172.1,2026-12-15,3980,,Partial exit (MTF): 8-EMA trail broken; 50% booked,
-FINEORG-2026-12-16,FINEORG,MTF,120,,6018.7358,2026-12-16,6265.2,,Full exit (MTF): 8-EMA trail broken; as per plan,
-MOTILALOFS-2026-12-16,MOTILALOFS,MTF,560,,1251,2026-12-16,1260.9,,Full exit (MTF): 8-EMA trail broken; as per plan,
+FINEORG-2026-12-16,FINEORG,MTF,120,2026-12-04,6018.7358,2026-12-16,6265.2,,Full exit (MTF): 8-EMA trail broken; as per plan,
+MOTILALOFS-2026-12-16,MOTILALOFS,MTF,560,2026-12-01,1251,2026-12-16,1260.9,,Full exit (MTF): 8-EMA trail broken; as per plan,
